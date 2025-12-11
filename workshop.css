@@ -1,0 +1,151 @@
+
+*{
+    margin: 0;
+}
+body{
+background-color: rgb(16, 16, 44) ;
+
+}
+
+header{
+    background-color: black;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+padding: 20px;
+}
+
+ul{
+    display: flex;
+    gap: 15px ;
+    list-style: none;
+    padding-right: 50px;
+    align-items: center;
+}
+
+ul li a{
+
+    text-decoration: none;
+    color: #fff;
+}
+ul li a:hover{
+color: rgb(62, 62, 141);
+
+}
+
+.im{
+
+background-image: url(images/roma.jpg);
+height: 360px ;
+background-repeat: no-repeat;
+background-position: center center;
+background-size: cover;
+color: #fff;
+text-align: center;
+font-size: 36px;
+font-weight: bold;
+display: flex;
+justify-content: center;
+align-items: center ;
+}
+
+.songs{
+display:grid;
+grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+padding: 40px;
+gap: 20px;
+
+}
+
+.song-card{
+background-color:black;
+border-radius: 8px;
+text-align: center;
+padding: 20px;
+box-shadow: 0 4px 10px rgb(62, 62, 141);
+transition: 0.3s ease-in-out;
+}
+.song-card:hover{
+transform: translateY(-8px);
+cursor: pointer;
+}
+.song-card img{
+width: 100%;
+height: 200px;
+border-radius: 8px;
+margin-bottom: 10px;
+
+}
+.song-card h2{
+font-size: 20px;
+margin-bottom: 10px;
+color: #fff;
+
+}
+
+.song-card p{
+
+margin-bottom: 8px;
+color: #fff;
+}
+
+.btn{
+border: none;
+border-radius: 5px;
+background-color:rgb(62, 62, 141);
+color:black;
+cursor: pointer;
+transition: 0.3s ease-in-out;
+
+}
+
+.btn:hover{
+background-color:#fff ;
+
+}
+
+footer{
+
+    background-color: black;
+color: #fff;
+padding: 15px 20px;
+text-align: center;
+margin-top: 40px;
+
+}
+
+.footer-links{
+margin-bottom: 15px;
+
+}
+
+.footer-links a{
+color: #fff;
+text-decoration: none;
+font-size: 14px;
+margin: 0 10px;
+
+}
+
+.footer-links a:hover{
+
+color: rgb(62, 62, 141);
+
+}
+
+.footer-social a i{
+color: #fff;
+font-size: 20px;
+margin: 0 10px;
+
+}
+
+.footer-social a i:hover{
+
+color: rgb(62, 62, 141) ;
+
+}
+
+.footer-social{
+    margin-bottom: 20px;
+}
